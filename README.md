@@ -1,6 +1,6 @@
 # Experiment 8: Reproducing an Image Using Prompts for Image Generation
-# NAME : NAVANEETH S
-# REG NO: 212225240097
+# NAME : VIGNESH K
+# REG NO: 212225240183
 ##  Aim
 To reproduce a given image using AI text-to-image generation tools by analyzing its visual details and crafting accurate prompts.  
 The objective is to understand how descriptive prompts influence the accuracy and creativity of the generated image.
